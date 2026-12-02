@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Web Server – Baiel</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #f1f5f9;
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 720px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 16px;
+      padding: 40px;
+    }
+    h1 { margin: 0 0 8px; font-size: 2.2rem; color: #38bdf8; }
+    h2 { margin-top: 28px; color: #fbbf24; font-size: 1.3rem; }
+    .subtitle { margin: 0 0 20px; color: #cbd5e1; }
+    ul { padding-left: 20px; line-height: 1.8; }
+    .slogan {
+      margin-top: 32px;
+      padding: 16px 20px;
+      border-left: 4px solid #fbbf24;
+      background: rgba(0, 0, 0, 0.25);
+      font-style: italic;
+      font-size: 1.15rem;
+    }
+    footer { margin-top: 24px; font-size: 0.85rem; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Welcome to My Web Server!</h1>
+    <p class="subtitle">Hosted with NGINX on Ubuntu, connected via SSH</p>
+
+    <h2>About me</h2>
+    <p>
+      Hi! My name is <strong>Baiel</strong>. I am a student who is just
+      starting to learn system administration. In this project I connected to
+      my Ubuntu virtual machine with SSH, checked the NGINX web server and
+      built this page myself.
+    </p>
+
+    <h2>My interests and skills</h2>
+    <ul>
+      <li>Learning Linux and the command line</li>
+      <li>Computers and technology</li>
+      <li>Music and gaming</li>
+    </ul>
+
+    <p class="slogan">“Every expert was once a beginner.”</p>
+
+    <footer>Made with HTML and CSS · Served by NGINX</footer>
+  </main>
+</body>
+</html>
